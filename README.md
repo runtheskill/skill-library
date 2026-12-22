@@ -9,6 +9,7 @@ Each guide gives you a prompt to copy, the original source, setup instructions, 
 | What you want to do | Guide | Source |
 | --- | --- | --- |
 | Find a skill for your next project | [Find Skills](guides/find-skills.md) | [Vercel](https://github.com/vercel-labs/skills) |
+| Animate your SVG logo three ways | [Logo Animation](guides/logo-animation.md) | [iart-ai](https://github.com/iart-ai/motion-design-skills/tree/main/skills/logo-animation) |
 
 ### Give a guide to your agent
 
