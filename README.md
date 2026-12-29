@@ -11,6 +11,7 @@ Each guide gives you a prompt to copy, the original source, setup instructions, 
 | Find a skill for your next project | [Find Skills](guides/find-skills.md) | [Vercel](https://github.com/vercel-labs/skills) |
 | Animate your SVG logo three ways | [Logo Animation](guides/logo-animation.md) | [iart-ai](https://github.com/iart-ai/motion-design-skills/tree/main/skills/logo-animation) |
 | Get short answers without the fluff | [Caveman](guides/caveman.md) | [Julius Brussee](https://github.com/JuliusBrussee/caveman) |
+| Plan a trip from saved Instagram Reels | [Someday Map setup guide](guides/someday-map-instagram-travel-collection.md) | [Someday Map](https://www.somedaymap.com/) |
 
 ### Give a guide to your agent
 
