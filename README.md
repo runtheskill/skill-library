@@ -12,6 +12,7 @@ Each guide gives you a prompt to copy, the original source, setup instructions, 
 | Animate your SVG logo three ways | [Logo Animation](guides/logo-animation.md) | [iart-ai](https://github.com/iart-ai/motion-design-skills/tree/main/skills/logo-animation) |
 | Get short answers without the fluff | [Caveman](guides/caveman.md) | [Julius Brussee](https://github.com/JuliusBrussee/caveman) |
 | Plan a trip from saved Instagram Reels | [Someday Map setup guide](guides/someday-map-instagram-travel-collection.md) | [Someday Map](https://www.somedaymap.com/) |
+| Create a Reel from idea to publishing | [Five AI skills for creating Reels](guides/five-reel-creation-skills.md) | [Reel Builder](https://github.com/Ootto-AI/claude-content-skills/blob/main/skills/reel-builder/SKILL.md) |
 
 ### Give a guide to your agent
 
